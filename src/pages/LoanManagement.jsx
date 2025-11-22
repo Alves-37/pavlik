@@ -117,8 +117,8 @@ const LoanManagement = () => {
       <div class="receipt">
         <div class="header">
           <div class="brand">
-            <div class="logo"><img src="/malabo-logo.svg" alt="Malabo"/></div>
-            <h1>Malabo Microcrédito</h1>
+            <div class="logo"><img src="/zm.jpg" alt="Malabo"/></div>
+            <h1>MICROCREDITO ZM</h1>
           </div>
           <div class="doc">
             <h2>Recibo de Pagamento</h2>

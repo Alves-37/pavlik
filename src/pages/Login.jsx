@@ -76,15 +76,19 @@ const Login = ({ onLogin }) => {
         <div style={{ textAlign: 'center', marginBottom: isMobile ? '1.5rem' : '2rem' }}>
           <div style={{
             width: isMobile ? '4rem' : '5rem',
-            height: isMobile ? '2.5rem' : '3rem',
+            height: isMobile ? '4rem' : '5rem',
             margin: '0 auto 1rem',
             display: 'flex',
             alignItems: 'center',
-            justifyContent: 'center'
+            justifyContent: 'center',
+            borderRadius: '9999px',
+            overflow: 'hidden',
+            backgroundColor: '#ffffff',
+            border: '1px solid #e5e7eb'
           }}>
             <img 
-              src="/malabo-logo.svg" 
-              alt="Malabo Microcrédito" 
+              src="/zm.jpg" 
+              alt="MICROCREDITO ZM" 
               style={{
                 width: '100%',
                 height: '100%',
@@ -98,7 +102,7 @@ const Login = ({ onLogin }) => {
             color: '#1f2937', 
             marginBottom: '0.5rem' 
           }}>
-            MALABO MICROCRÉDITO
+            MICROCREDITO ZM
           </h1>
           <p style={{ 
             color: '#6b7280',

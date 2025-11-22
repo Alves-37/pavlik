@@ -81,8 +81,8 @@ const Sidebar = ({ isMobile, sidebarOpen, setSidebarOpen }) => {
             overflow: 'hidden'
           }}>
             <img 
-              src="/malabo-logo.svg" 
-              alt="Malabo Microcrédito" 
+              src="/zm.jpg" 
+              alt="MICROCREDITO ZM" 
               style={{
                 width: '100%',
                 height: '100%',
@@ -97,7 +97,7 @@ const Sidebar = ({ isMobile, sidebarOpen, setSidebarOpen }) => {
             fontWeight: 'bold',
             fontSize: '1rem'
           }}>
-            MALABO MICROCRÉDITO
+            MICROCREDITO ZM
           </span>
         </div>
       </div>

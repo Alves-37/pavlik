@@ -133,7 +133,7 @@ const ClientPortal = () => {
     </style></head><body>
     <div class="receipt">
       <div class="header">
-        <div class="brand"><div class="logo"><img src="/malabo-logo.svg" alt="Malabo"/></div><h1>Malabo Microcrédito</h1></div>
+        <div class="brand"><div class="logo"><img src="/zm.jpg" alt="MICROCREDITO ZM"/></div><h1>MICROCREDITO ZM</h1></div>
         <div class="doc"><h2>Recibo de Pagamento</h2><p>Empréstimo #${loan.id}</p></div>
       </div>
       <div class="section two-cols">

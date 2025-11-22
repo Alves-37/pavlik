@@ -109,7 +109,7 @@ const Reports = () => {
       .right{text-align:right}
     </style></head><body>
       <header>
-        <div style=\"display:flex;align-items:center;gap:8px\"><img src=\"/malabo-logo.svg\" style=\"width:18px;height:18px\"/> <strong>Malabo Microcrédito</strong></div>
+        <div style=\"display:flex;align-items:center;gap:8px\"><img src=\"/zm.jpg\" style=\"width:18px;height:18px\"/> <strong>MICROCREDITO ZM</strong></div>
         <div>Relatório de Pagamentos</div>
       </header>
       <footer>
